@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Al fin",
+    "file": "Al fin.mp3",
+    "bpm": 117.5
+  },
+  {
+    "name": "Amor de mis amores",
+    "file": "Amor de mis amores.mp3",
+    "bpm": 86.1
+  },
+  {
+    "name": "Another place",
+    "file": "Another place.mp3",
+    "bpm": 57.4
+  },
+  {
+    "name": "Chocolate",
+    "file": "Chocolate.mp3",
+    "bpm": 107.7
+  },
+  {
+    "name": "Hace tiempo",
+    "file": "Hace tiempo.mp3",
+    "bpm": 172.3
+  },
+  {
+    "name": "I wonder",
+    "file": "I wonder.mp3",
+    "bpm": 95.7
+  },
+  {
+    "name": "Let it happen",
+    "file": "Let it happen.mp3",
+    "bpm": 117.5
+  }
+]
